@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi everyone, I'm BoldCompass55 📚
 
-<!--
-**BoldCompass55/BoldCompass55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer who enjoys meditation
 
-Here are some ideas to get you started:
+> Howdy! Frontend developer · Ruby · conversational Spanish · sci-fi novels & podcasts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys philosophy. A firm believer in good documentation.
+
+**What do you work with?**
+Python, TypeScript, TypeScript & React, Dart, Go & Docker.
+
+**What do you do?**
+I'm a programmer. First, solve the problem. Then write the code. Based in Abu Dhabi.
+
+**What are you working on right now?**
+Exploring testing; Learning Perl and Kotlin; Building a home lab setup.
+
+**Any fun fact?**
+My editor config is older than some of my repos.
